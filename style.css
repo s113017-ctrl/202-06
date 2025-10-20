@@ -1,0 +1,21 @@
+body {
+    background-color: #121212;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Gaegu', cursive;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-weight: 700; /* 讓標題字體粗一點 */
+}
+
+canvas {
+    background-color: #000000;
+    border: 2px solid #ffffff;
+}
